@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #d11141;
+  --color-brand-dark: #a80d34;
+  --color-charcoal: #111111;
+  --color-gold: #c89d54;
+  --color-gold-soft: #e9d9b8;
+  --color-rose-tint: #fdf2f4;
+  --color-alabaster: #f8f9fa;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-700 antialiased;
+}
+
+::selection {
+  background-color: #d11141;
+  color: #ffffff;
+}
