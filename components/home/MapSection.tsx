@@ -11,11 +11,9 @@ export default function MapSection() {
             <span>🗺️ Master Plan Layout</span>
           </div>
           <h2 className="text-3xl font-extrabold text-slate-900 mb-3">
-            Bhagat Singh Colony Extension — Master Plan
+           Shree Rudra Homes — Master Plan
           </h2>
-          <p className="text-slate-600 text-sm">
-            Showing exact plot dimensions, 25ft & 30ft street widths, and Hissar-Ambala Road connectivity.
-          </p>
+      
         </div>
 
         {/* Full Width Map Display Container */}
@@ -30,7 +28,7 @@ export default function MapSection() {
 
           {/* Footer details under map */}
           <div className="mt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2 px-2">
-            <span>📍 Location: Kaithal, Haryana (Near Chotu Ram Chowk / Hissar-Ambala Road)</span>
+            <span>📍 Location: Sector 15, Narwana (District Jind)</span>
             <span className="font-semibold text-slate-700">100% Clear Titles & Ready to Build Plots</span>
           </div>
         </div>
