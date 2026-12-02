@@ -134,7 +134,7 @@ export default function NarwanaPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Site Plan & Master Map"
-              title="Approved Layout Plan — Bhagat Singh Colony Extension"
+              title="Approved Layout Plan — Shree Rudra Homes"
               sub="Zoom in/out buttons se map ko detail mein dekhein, ya scroll karke explore karein."
             />
           </Reveal>
@@ -142,10 +142,10 @@ export default function NarwanaPage() {
             <ZoomSlot
               src="/images/narwana-map1.png"
               alt="Master map"
-              label="FINAL MAP – Bhagat Singh Colony Extension"
+              label="FINAL MAP – Shree Rudra Homes"
             />
             <p className="mt-5 text-center text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Caption: Approved Layout Plan — Bhagat Singh Colony Extension
+              Caption: Approved Layout Plan — Shree Rudra Homes
             </p>
           </Reveal>
         </div>
