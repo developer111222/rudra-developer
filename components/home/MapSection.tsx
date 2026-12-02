@@ -22,7 +22,7 @@ export default function MapSection() {
         <div className="bg-white p-4 sm:p-6 rounded-3xl shadow-lg border border-slate-200">
           <div className="relative w-full h-[65vh] sm:h-[75vh] bg-slate-100 rounded-2xl overflow-hidden border border-slate-200">
             <img
-              src="/map.jpeg"
+                  src="/images/narwana-map1.png"
               alt="Bhagat Singh Colony Extension Master Plan"
               className="w-full h-full object-contain mx-auto"
             />
